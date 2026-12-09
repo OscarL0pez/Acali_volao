@@ -642,6 +642,26 @@
     background: var(--cream);
     padding: 100px 0;
   }
+  .upcoming-event {
+    background: #101b2a;
+    color: var(--cream);
+    padding: 80px 0;
+  }
+  .upcoming-event .section-head .eyebrow { color: #43c9ed; }
+  .upcoming-event .section-head .lead { color: rgba(251,243,226,0.78); }
+  .upcoming-event .event-date { background: #43c9ed; }
+  .upcoming-event .event-tag { background: #43c9ed; color: #101b2a; }
+  .upcoming-event .event-title .accent { color: #43c9ed; }
+  .upcoming-event .event-meta-text .k,
+  .upcoming-event .event-meta-icon svg { color: #43c9ed; }
+  .upcoming-event .btn-primary {
+    background: #43c9ed;
+    color: #101b2a;
+    border-color: var(--cream);
+    box-shadow: 4px 4px 0 var(--cream);
+  }
+  .upcoming-event .btn-primary:hover { background: white; }
+  .upcoming-event .event-num { font-size: clamp(6rem, 18vw, 10rem); }
   .event-card {
     display: grid;
     grid-template-columns: 1fr 1.2fr;
@@ -1302,9 +1322,9 @@
         </h3>
         <p class="poster-script">¡y mucho más por venir!</p>
         <dl class="poster-meta">
-          <dt>Próximo</dt><dd>Lo anunciaremos pronto</dd>
-          <dt>Dónde</dt><dd>La Línea de la Concepción</dd>
-          <dt>Socios</dt><dd>Plazas reservadas</dd>
+          <dt>Próximo</dt><dd>Elección Diosa y Ninfas 2027</dd>
+          <dt>Cuándo</dt><dd>18 diciembre · 20:00</dd>
+          <dt>Dónde</dt><dd>Peña Balona</dd>
         </dl>
       </div>
 
@@ -1322,31 +1342,92 @@
 <div class="event-banner" aria-hidden="true">
   <div class="event-marquee">
     <span>
-      <span>Nuestra Primera Comunión</span>
+      <span>Elección Diosa y Ninfas 2027</span>
       <span class="star">✦</span>
-      <span class="pop">Sábado 16 Mayo</span>
+      <span class="pop">18 diciembre · 20:00</span>
       <span class="star">✦</span>
-      <span>Peña Flamenca Linense</span>
+      <span>Peña Balona</span>
       <span class="star">✦</span>
-      <span class="pop">13:00h</span>
+      <span class="pop">Inscripción abierta</span>
       <span class="star">✦</span>
-      <span>Arroz Gratis</span>
+      <span>La Línea de la Concepción</span>
       <span class="star">✦</span>
     </span>
     <span aria-hidden="true">
-      <span>Nuestra Primera Comunión</span>
+      <span>Elección Diosa y Ninfas 2027</span>
       <span class="star">✦</span>
-      <span class="pop">Sábado 16 Mayo</span>
+      <span class="pop">18 diciembre · 20:00</span>
       <span class="star">✦</span>
-      <span>Peña Flamenca Linense</span>
+      <span>Peña Balona</span>
       <span class="star">✦</span>
-      <span class="pop">13:00h</span>
+      <span class="pop">Inscripción abierta</span>
       <span class="star">✦</span>
-      <span>Arroz Gratis</span>
+      <span>La Línea de la Concepción</span>
       <span class="star">✦</span>
     </span>
   </div>
 </div>
+
+<!-- ─── PRÓXIMO EVENTO ─── -->
+<section class="upcoming-event" id="evento">
+  <div class="wrap">
+    <div class="section-head" style="margin-bottom: 40px">
+      <span class="eyebrow">— Próxima cita · inscripción abierta</span>
+      <h2>El carnaval <span style="color: #43c9ed; font-style: italic">elige</span> a sus estrellas</h2>
+      <p class="lead">Acompáñanos en la elección de la Diosa y las Ninfas del Carnaval de la Concha Fina 2027 y en una noche de presentaciones y reconocimientos carnavaleros.</p>
+    </div>
+
+    <article class="event-card upcoming-card">
+      <div class="event-date">
+        <span class="event-day">Viernes</span>
+        <span class="event-num">18</span>
+        <span class="event-month">Diciembre</span>
+        <span class="event-year">2026 · 20:00h</span>
+      </div>
+      <div class="event-body">
+        <span class="event-tag">Carnaval de la Concha Fina · 2027</span>
+        <h3 class="event-title">Elección de <span class="accent">Diosa y Ninfas</span></h3>
+        <p class="event-desc">Una noche especial para celebrar el carnaval linense, con la presentación oficial del pregoner@ y del pregoner@ infantil, del Dios Momo 2027 y de las insignias <strong>“Volaor de Plata 2027”</strong>.</p>
+
+        <div class="event-meta">
+          <div class="event-meta-item">
+            <div class="event-meta-icon"><svg><use href="#i-cal"/></svg></div>
+            <div class="event-meta-text">
+              <div class="k">Cuándo</div>
+              <div class="v">Viernes 18 de diciembre de 2026</div>
+            </div>
+          </div>
+          <div class="event-meta-item">
+            <div class="event-meta-icon"><svg><use href="#i-clock"/></svg></div>
+            <div class="event-meta-text">
+              <div class="k">Hora</div>
+              <div class="v">20:00</div>
+            </div>
+          </div>
+          <div class="event-meta-item">
+            <div class="event-meta-icon"><svg><use href="#i-pin"/></svg></div>
+            <div class="event-meta-text">
+              <div class="k">Dónde</div>
+              <div class="v">Peña Balona · C/ Clavel 54, La Línea</div>
+            </div>
+          </div>
+          <div class="event-meta-item">
+            <div class="event-meta-icon"><svg><use href="#i-ticket"/></svg></div>
+            <div class="event-meta-text">
+              <div class="k">Inscripción</div>
+              <div class="v">Del 11 al 16 de diciembre de 2026</div>
+            </div>
+          </div>
+        </div>
+
+        <a class="btn btn-primary" href="https://forms.gle/GMLiMkJ4R7WnZudP7" target="_blank" rel="noopener noreferrer">
+          Completar inscripción
+          <svg width="18" height="18" class="arrow"><use href="#i-arrow"/></svg>
+        </a>
+      </div>
+    </article>
+  </div>
+</section>
 
 <!-- ─── BENEFICIOS ─── -->
 <section class="benefits section-pad" id="beneficios">
@@ -1431,7 +1512,7 @@
 </div>
 
 <!-- ─── EVENTO PASADO + GALERÍA ─── -->
-<section class="event-detail" id="evento">
+<section class="event-detail" id="galeria">
   <div class="wrap">
     <div class="section-head" style="margin-bottom: 40px">
       <span class="eyebrow" style="color: var(--magenta)">— Así lo vivimos</span>
